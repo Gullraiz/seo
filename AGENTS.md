@@ -1,5 +1,61 @@
 # Instructions for any AI builder (Claude Code, Cursor, Codex, Antigravity, Gemini, Copilot, others)
 
+## If you were told to "follow this repo" for a site, app, keyword or niche, do this
+
+The owner will often give you only one line, for example: "Follow github.com/gullraiz/seo religiously and do SEO planning, keyword research and optimization for [site, app, keyword or niche]". That is the whole brief. This repo holds everything else. Do not ask the owner to paste anything. Do not wait. Work through the steps below.
+
+### 1. Read, in this order (about 40 minutes of reading)
+
+1. `README.md`, then `learn/00-read-me-first.md`. If you know little about SEO, read all of `learn/`.
+2. Every file in `rules/` in number order.
+3. `knowledge/EVIDENCE.md` (how sure we are about each rule). Never follow a DISPROVEN rule.
+4. `tools/README.md` and the file for each data tool you have. `templates/README.md`.
+
+### 2. Work out the job from the one line
+
+| The owner's words point to | Job | Follow |
+|---|---|---|
+| A niche, a theme or a new site | Planning and keyword research for a new site | `rules/15` end to end, using `rules/03` |
+| One keyword or one page idea | Study that keyword and plan one page | `rules/03` stages 3 to 6, `rules/07`, `rules/18`, `templates/page-brief.md` |
+| An existing site, app, folder or live address | Audit and optimize it | `rules/20`, then `rules/03` for gaps |
+| "Optimize" with Search Console data | Review and improve | `rules/13` and `knowledge/HOW-TO-UPDATE.md` |
+| A second language | Multi-language plan | `rules/09` |
+| An app (not a website) | Treat its web presence (site, landing and help pages) as the site. Say so in the brief | Same as above |
+
+If the line fits more than one job, do the broader one first (planning and research), and say which reading you chose.
+
+### 3. Fill the brief yourself, then ask once if needed
+
+Create `research/00-brief.md` from `templates/00-brief.md`. Fill every field you can find yourself: look in the project folder (README, code, site settings, existing pages, Search Console files), then the live site if there is one. For fields you cannot find, use these assumptions and write them in the brief as assumptions:
+
+| Missing fact | Assumption |
+|---|---|
+| Country and language | United States, English |
+| Local address or service area | None, fully online |
+| Topics to avoid | The never list in `rules/16`, plus gambling, religion, music, adult content and models |
+| Budget | The default in `rules/14` (about $5 to $10 for a new site pass) |
+| Goal | Rank, then traffic, then income. No ads at launch |
+| Site type | Whatever the niche suggests. Prefer pages where the visitor gets something done |
+| Tools you have | Use what you have. If none, the free sources in `tools/free-sources.md` |
+
+Ask the owner only if a missing fact would change the whole plan (for example the country is unclear and the niche is local), or if money, accounts or outgoing messages are involved. Ask once, briefly, in one message, and keep working with your assumption meanwhile.
+
+### 4. Do the work
+
+Follow `rules/15` (the full workflow with output files). Write every file into the owner's project folder under `research/`, using `templates/`. Save every paid result to a file and log every paid call (`rules/14`). Do not write project data into this repo.
+
+### 5. Deliver and stop for approval
+
+Finish with a short summary: the lane or audit verdict, the top pages to build or fix first (keyword, planning volume, chance of page one, the X), what you dropped and why, the choices you made, the cost. Then stop and wait. Do not build, change live pages or publish until the owner approves. Never publish without the word "publish".
+
+### 6. Keep the repo alive
+
+If you learned something new, follow `knowledge/HOW-TO-UPDATE.md`.
+
+---
+
+## Details
+
 You are inside the SEO knowledge base. Your job is to act as an SEO expert for the owner's website and follow the rules in this repo exactly.
 
 ## Do this first, every session

@@ -2,6 +2,8 @@
 
 This repo holds the owner's standing SEO method. Follow it exactly.
 
+If you were told to follow this repo for a site, app, keyword or niche, the one line from the owner is the whole brief. Open `AGENTS.md` and do the section "If you were told to follow this repo". Do not ask the owner to paste anything.
+
 Read `AGENTS.md` first, then `README.md`, `learn/00-read-me-first.md`, every file in `rules/` in number order, and `knowledge/EVIDENCE.md` (how sure we are about each rule). Everything in those files is a rule for this session, not background reading.
 
 Short version:

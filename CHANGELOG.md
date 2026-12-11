@@ -5,3 +5,6 @@ First version. Built from the SEO playbook (sections 1 to 18) plus rules learned
 
 ## 2026-12-11, version 1.1
 Added `learn/` (SEO from zero, strategies, worked examples, mistakes, decision recipes) and `knowledge/` (evidence register, findings log, planned tests, update process, retired rules).
+
+## 2026-12-11, version 1.2
+One-line instruction: AGENTS.md now opens with the full "If you were told to follow this repo" section. Added `rules/20-optimize-existing-site.md`. Rewrote PROMPT.md around the one line.

@@ -1,31 +1,39 @@
 # The prompt
 
-Give the AI builder the link to this repo and paste this. Fill the five blanks. That is all.
+## The one line (this is all you need)
 
-## Short prompt (copy this)
+Give any AI builder the repo and say:
+
+> Follow github.com/gullraiz/seo religiously and do SEO planning, keyword research and optimization for [your site, app, keyword or niche].
+
+Examples:
+
+- "Follow github.com/gullraiz/seo religiously and do SEO planning and keyword research for a free home budgeting calculator site."
+- "Follow github.com/gullraiz/seo religiously and optimize my site in this folder."
+- "Follow github.com/gullraiz/seo religiously and plan the page for the keyword 'wire size calculator'."
+
+The builder reads `AGENTS.md` ("If you were told to follow this repo"), works out the job, fills in what is missing with stated assumptions, does the work, saves files, and stops for your approval. You paste nothing else.
+
+## If the builder cannot open links
+
+Download this repo as a zip, put it in the builder's workspace folder and say: "Follow the folder seo/ religiously and do SEO planning, keyword research and optimization for [niche]. Start with AGENTS.md." Same result.
+
+## Optional: a longer prompt with the facts already filled in
+
+Use it only if you want to control the facts yourself.
 
 ```
-Read the repo https://github.com/gullraiz/seo completely (start with AGENTS.md, then README.md and every file in rules/). It is my standing SEO method. Follow it exactly.
-
-Do keyword research for this project:
+Follow github.com/gullraiz/seo religiously. Do keyword research for this project:
 - Niche or site type: [FILL IN]
 - Country and language: [FILL IN, e.g. United States, English]
 - Local address or service area: [FILL IN, or "none, fully online"]
 - Topics to avoid: [FILL IN, or "none"]
 - Data budget: [FILL IN, or "default"]
-
-Use whatever data tools you have. Save every result to files in a research/ folder using the layouts in templates/. Stop at the wave plan and wait for my approval. Do not build or publish anything.
+Stop at the wave plan and wait for my approval.
 ```
 
-## If the builder cannot open links
+## Other one-liners
 
-Download this repo as a zip, put it in the builder's workspace folder, and say: "Read the folder seo/ completely, start with AGENTS.md." Same result.
-
-## Other jobs, same repo
-
-Change only the "Do keyword research" line.
-
-- New page: "Plan and write one page for [keyword] using rules/07, 05, 06 and templates/page-brief.md. Stop before publishing."
-- Check a finished site: "Audit the site at [folder or URL] against rules/07, 08, 10, 11 and 18. Report problems in a table. Do not change anything."
-- After launch: "Do the after-launch review from rules/13 with this Search Console export: [file]."
-- Add a second language: "Plan the [language] version using rules/09. Do not translate keywords."
+- After launch: "Follow github.com/gullraiz/seo religiously and do the after-launch review with this Search Console export: [file]."
+- Add a language: "Follow github.com/gullraiz/seo religiously and plan the [language] version of my site."
+- Teach the repo something new: "Follow github.com/gullraiz/seo religiously and add this finding to the repo: [finding or file]."

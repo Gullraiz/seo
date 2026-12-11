@@ -2,6 +2,14 @@
 
 A self-contained set of SEO rules, workflows and file templates. Point any AI builder at this repo and it can do keyword research, plan pages, build them to a high standard, and launch in the right order. Nothing needs to be pasted again and again.
 
+## The one-line instruction
+
+Give any AI builder this and nothing else:
+
+> Follow github.com/gullraiz/seo religiously and do SEO planning, keyword research and optimization for [your site, app, keyword or niche].
+
+The repo carries the rest: what to read, how to fill in missing facts, the full workflow, the files to save and when to stop for your approval.
+
 The rules are general. They fit tool sites, service sites, shops and content sites. They do not depend on one data tool.
 
 ## How to use it (30 seconds)
@@ -27,7 +35,7 @@ Entry files for each builder are included, so it loads the rules by itself: `AGE
 | 8 | `rules/14` | Cost discipline for paid data tools |
 | 9 | `rules/15` | The whole job as one table with output files |
 | 10 | `rules/16` to `rules/18` | Never list, claims to doubt, page checklist |
-| 11 | `rules/19` | Extra rules for tool and calculator sites |
+| 11 | `rules/19`, `rules/20` | Extra rules for tool and calculator sites, and for optimizing an existing site |
 | 12 | `tools/` | How to use DataForSEO, Ahrefs, Semrush, Apify and the free sources cheaply |
 | 13 | `templates/` | Empty layouts for every output file |
 | 14 | `knowledge/` | The living part: evidence status of every rule, findings log, planned tests, how to add findings and retire wrong rules |
