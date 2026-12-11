@@ -17,6 +17,7 @@ Entry files for each builder are included, so it loads the rules by itself: `AGE
 | # | File | What it holds |
 |---|---|---|
 | 1 | `AGENTS.md` | The builder's first instructions |
+| 1b | `learn/` | SEO from zero: plain words, winning strategies, worked examples, mistakes, decision recipes. A weak builder reads all five files first |
 | 2 | `rules/01-core-rules.md` | The ten core rules |
 | 3 | `rules/02-search-now.md` | How search and AI answers work now |
 | 4 | `rules/03-keyword-workflow.md` | Keyword research, stages 0 to 7 |
@@ -29,6 +30,7 @@ Entry files for each builder are included, so it loads the rules by itself: `AGE
 | 11 | `rules/19` | Extra rules for tool and calculator sites |
 | 12 | `tools/` | How to use DataForSEO, Ahrefs, Semrush, Apify and the free sources cheaply |
 | 13 | `templates/` | Empty layouts for every output file |
+| 14 | `knowledge/` | The living part: evidence status of every rule, findings log, planned tests, how to add findings and retire wrong rules |
 
 ## What the builder produces
 
@@ -47,6 +49,8 @@ In the project folder (not here), under `research/`: `00-brief.md`, `00-lane.md`
 - **[Our call]** a design choice, to be checked after launch.
 
 ## Keeping this repo current
+
+This repo learns. Every rule has a status in `knowledge/EVIDENCE.md`. New research and our own Search Console results go in through `knowledge/HOW-TO-UPDATE.md`, and rules proven wrong move to `knowledge/RETIRED.md`.
 
 - Rules change when search changes. Review every 6 months. Put the date and reason in `CHANGELOG.md`.
 - Add a lesson only when it was real and general. Keep site-specific facts (names, accounts, keys, emails) out of this repo. Never put secrets here.

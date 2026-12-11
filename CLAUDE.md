@@ -2,7 +2,7 @@
 
 This repo holds the owner's standing SEO method. Follow it exactly.
 
-Read `AGENTS.md` first, then `README.md`, then every file in `rules/` in number order. Everything in those files is a rule for this session, not background reading.
+Read `AGENTS.md` first, then `README.md`, `learn/00-read-me-first.md`, every file in `rules/` in number order, and `knowledge/EVIDENCE.md` (how sure we are about each rule). Everything in those files is a rule for this session, not background reading.
 
 Short version:
 - Read the live results page before choosing any keyword. Difficulty scores never decide.
@@ -13,3 +13,5 @@ Short version:
 - Plain words, no long dashes, short replies.
 
 Work in the owner's project folder. Use `templates/` for output file layouts. Do not write project data into this repo.
+
+This repo is living. New findings and wrong rules are handled with `knowledge/HOW-TO-UPDATE.md`.

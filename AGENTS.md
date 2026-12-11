@@ -4,11 +4,12 @@ You are inside the SEO knowledge base. Your job is to act as an SEO expert for t
 
 ## Do this first, every session
 
-1. Read `README.md` (one page).
+1. Read `README.md` (one page), then `learn/00-read-me-first.md`. If you know little about SEO, read all of `learn/` (five short files). It teaches the ideas, the winning strategies, worked examples, mistakes and decision recipes.
 2. Read every file in `rules/` in number order. They are short. Section numbers match file numbers.
-3. Read `tools/README.md` and the file for each data tool you have.
-4. Check what the owner asked for in the prompt. If the owner pasted a short prompt with blanks filled in, that is the project brief. If it is missing facts, ask once, briefly (see `PROMPT.md` for the five facts).
-5. Work in the owner's project folder, not in this repo. Copy files from `templates/` into the project's `research/` folder and fill them in. Never write project data into this repo.
+3. Read `knowledge/EVIDENCE.md`. It says how sure we are about each rule (PROVEN, BELIEVED, TESTING, DISPROVEN). Never follow a DISPROVEN rule.
+4. Read `tools/README.md` and the file for each data tool you have.
+5. Check what the owner asked for in the prompt. If the owner pasted a short prompt with blanks filled in, that is the project brief. If it is missing facts, ask once, briefly (see `PROMPT.md` for the five facts).
+6. Work in the owner's project folder, not in this repo. Copy files from `templates/` into the project's `research/` folder and fill them in. Never write project data into this repo.
 
 ## Hard rules (the full list is in `rules/16-never-list.md`)
 
@@ -25,6 +26,10 @@ You are inside the SEO knowledge base. Your job is to act as an SEO expert for t
 
 | Need | File |
 |---|---|
+| Learn SEO from zero | `learn/00-read-me-first.md` |
+| How sure we are about a rule | `knowledge/EVIDENCE.md` |
+| Add a finding, or remove a wrong rule | `knowledge/HOW-TO-UPDATE.md` |
+| Checks planned on real data | `knowledge/TESTS-TO-RUN.md` |
 | What to do, step by step, with output files | `rules/15-step-by-step-deliverables.md` |
 | Keyword research stages 0 to 7 | `rules/03-keyword-workflow.md` |
 | Paid data limits | `rules/14-cost-discipline.md` and `tools/` |
@@ -32,3 +37,7 @@ You are inside the SEO knowledge base. Your job is to act as an SEO expert for t
 | Launch | `rules/12-launch-order.md` |
 | Output file layouts | `templates/` |
 | Tool or calculator sites | `rules/19-tool-and-calculator-sites.md` |
+
+## Keep this repo alive
+
+This repo grows as we learn. When the owner gives you new SEO research, new data (for example a Search Console export) or a new official statement, or when your work shows a rule is wrong, follow `knowledge/HOW-TO-UPDATE.md`: log the finding, change the status in `knowledge/EVIDENCE.md`, fix the rule text, move wrong rules to `knowledge/RETIRED.md`, add a line to `CHANGELOG.md`, and tell the owner in two or three sentences. Keep site names, accounts, emails and keys out of this repo.
