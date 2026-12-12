@@ -21,6 +21,17 @@ Newest first. One entry per finding or change. Use the template at the bottom.
 
 ---
 
+## 2026-12-12. Edge health check of three small static sites
+
+- Source: Cloudflare analytics (5 to 7 days) and zone settings for three tool sites on the free plan.
+- Finding: traffic came from 15+ countries, so the sites are served worldwide. About half of all requests were 404 or 403. Nearly all of those were bots probing for secret files (.env, wp-config, .git/config, wp-login). They find nothing and cost nothing, so they are not a site fault. Do not read raw 404 counts as broken pages. One site still allowed TLS 1.0 and was set to 1.2.
+- Rules affected: none. Ops note only.
+- Change: add "check minimum TLS is 1.2 and www to apex redirect exists" to the new-site setup. When judging 404s, filter to paths that look like real pages first.
+- Confidence: observation, one week.
+- Next check: after the next Search Console review, compare crawl errors with this list to confirm no real page returns 404.
+
+---
+
 ## Entry template
 
 ```
