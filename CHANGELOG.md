@@ -8,3 +8,7 @@ Added `learn/` (SEO from zero, strategies, worked examples, mistakes, decision r
 
 ## 2026-12-11, version 1.2
 One-line instruction: AGENTS.md now opens with the full "If you were told to follow this repo" section. Added `rules/20-optimize-existing-site.md`. Rewrote PROMPT.md around the one line.
+
+## 2026-12-12, version 1.3
+Added a mistakes log (reporting and analysis) to `learn/04`, new evidence rows SC1 to SC6, a section on index checks in `rules/20`, and test T7. Cause: a wrong guess about index status, caught by the owner.
+

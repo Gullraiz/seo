@@ -28,3 +28,8 @@ Record the answer in `FINDINGS-LOG.md` and update `EVIDENCE.md`.
 | Week 8 | T1, T6, T10 |
 | Week 12 (2 to 3 months) | The full review: T1 to T9 |
 | Every quarter after | T1, T4, T8, T9 and the decay check from `rules/13` |
+
+## T7. Title change after 4 weeks (added 2026-12-12)
+
+Measure: for pages with 50 or more impressions and under 2% CTR at week 4, change only the title, wait 4 weeks, compare CTR and position. Source: Search Console. Confirms SC3 if CTR rises with position unchanged. Overturned if no change or a drop.
+
