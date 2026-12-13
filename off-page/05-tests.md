@@ -7,4 +7,4 @@
 Record the answer in `knowledge/findings/` and update LB2 to LB4.
 
 ---
-Part of: [Tests index](../TESTS-TO-RUN.md)
+Part of: [Off-page index](README.md) and [Tests index](../knowledge/TESTS-TO-RUN.md)

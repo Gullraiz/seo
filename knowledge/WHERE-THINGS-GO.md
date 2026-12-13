@@ -12,6 +12,7 @@ Never add text to a big catch-all file. Put each thing in the file for its topic
 | A worked example with numbers | The matching file in `learn/03-worked-examples/` | None |
 | A planned check on real data | Row in the matching file in `knowledge/tests/` | Add to the schedule in `knowledge/TESTS-TO-RUN.md` |
 | A rule proven wrong | `knowledge/RETIRED.md` (Step 4) | Remove from `rules/` and `learn/` |
+| Anything about links, listings, mentions or other off-page work (rule, evidence, test, lesson, how to measure) | The matching file in `off-page/` (see its README) | None |
 | A data tool tip | The file for that tool in `tools/` | None |
 
 ---

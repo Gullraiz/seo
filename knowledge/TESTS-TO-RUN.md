@@ -11,7 +11,7 @@ Record the answer in a new file in `findings/` (see `FINDINGS-LOG.md`) and updat
 | [`tests/01-research-method.md`](tests/01-research-method.md) | T1, T2, T3, T6 | Hit rate, chance of page one, planning volume, clusters |
 | [`tests/02-page-design-and-ai.md`](tests/02-page-design-and-ai.md) | T4, T5, T9, T10 | AI Overview clicks, quick answers, Bing and AI reports, first screen and static HTML |
 | [`tests/03-links-titles-and-habits.md`](tests/03-links-titles-and-habits.md) | T7, T8, T13, T14 | Internal links and hubs, title rewrites, leaving the site alone |
-| [`tests/05-link-building.md`](tests/05-link-building.md) | T15 | Free link building results |
+| [`../off-page/05-tests.md`](../off-page/05-tests.md) | T15 | Off-page SEO tests, kept in its own section |
 | [`tests/04-local-and-language.md`](tests/04-local-and-language.md) | T11, T12 | City pages, service pages, second language |
 
 New test: add it to the file for its topic with the next free ID (T15, T16 and so on), then add the row to the schedule below.

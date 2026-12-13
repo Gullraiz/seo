@@ -18,7 +18,7 @@ Status key: P = PROVEN, B = BELIEVED, T = TESTING, D = DISPROVEN.
 | [`evidence/06-process-cost.md`](evidence/06-process-cost.md) | C1 to C6 | Process, cost and launch habits |
 | [`evidence/07-search-console-index.md`](evidence/07-search-console-index.md) | SC1 to SC6 | Search Console and index checks |
 | [`evidence/08-hosting-moves.md`](evidence/08-hosting-moves.md) | HM1, HM2 | Moving a site between hosting accounts |
-| [`evidence/09-link-building.md`](evidence/09-link-building.md) | LB1 to LB5 | Free link building |
+| [`../off-page/03-evidence.md`](../off-page/03-evidence.md) | LB1 to LB5 | Off-page SEO (links), kept in its own section |
 
 ## Adding a rule
 

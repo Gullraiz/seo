@@ -1,4 +1,4 @@
-# 23. Free link building for a new site
+# Off-page rules: free link building for a new site
 
 - Links are the main gap on a new site. Pages alone do not fill it. [Consensus]
 - Only earn links by being useful: honest listings on free directories, an honest launch post, an answer to a real question that says who built the tool, a resource page owner who chooses to add you. [Proven as Google policy: links made to move rankings are link spam]
@@ -11,7 +11,7 @@
 - Measure with the free Search Console Links report. Judge a link only with before and after data. [Our call, test T15]
 - Wait until a site finishes any host move before building links to it. [Our call]
 
-Evidence rows: LB1 to LB5 in `knowledge/evidence/09-link-building.md`. Test: T15.
+Evidence rows: LB1 to LB5 in [03-evidence.md](03-evidence.md). Test: T15 in [05-tests.md](05-tests.md). Measuring: [04-measuring.md](04-measuring.md).
 
 ---
-Part of the SEO rules in this repo. Confidence marks: [Proven], [Consensus], [Our call].
+Part of the off-page section ([README](README.md)). Confidence marks: [Proven], [Consensus], [Our call].
