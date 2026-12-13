@@ -10,6 +10,7 @@
 - [ ] JSON-LD valid and honest. Open Graph and share image.
 - [ ] Fast: LCP 2.5 s or less, INP 200 ms or less, CLS 0.1 or less. 360 px with no sideways scroll. Touch targets 44 px or more. Inputs 16 px or more.
 - [ ] Readable with scripts off. Wrong paths tested. No popups.
+- [ ] Favicon: one icon, the same on every page. Serve `/favicon.ico` (it must not be a 404) plus an SVG and a 48 px PNG linked in the head. Check it with a `site:` search after launch.
 - [ ] In the sitemap with the same URL form. Hreflang pairs if bilingual.
 
 ---

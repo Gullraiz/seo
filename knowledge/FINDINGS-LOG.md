@@ -37,6 +37,17 @@ Newest first. One entry per finding or change. Use the template at the bottom.
 
 ---
 
+## 2026-12-13. Favicon: blue default icon on the home result
+
+- Source: Google search for `site:` on one of our tool sites, plus a live check of the pages (13 Dec 2026).
+- Finding: every inner page showed our icon, but the home result showed Google's blue default icon under the plain `http://` address. All pages already linked the same SVG icon and `http://` already redirected to `https://`. The site had no `/favicon.ico` (it returned a 404). Google kept an old saved icon for the home address.
+- Rules affected: 18 (page checklist), 12 (launch order).
+- Change: added a favicon line to the page checklist. Serve `/favicon.ico` and a 48 px PNG from day one, and look at the `site:` result after launch, not just the browser tab.
+- Confidence: one case. Whether the extra files make Google refresh the icon is not yet confirmed.
+- Next check: `site:` search about 4 weeks after the fix goes live. Record whether the home icon changed.
+
+---
+
 ## 2026-12-11. Repo created
 
 - Source: SEO playbook (11 Dec 2026), keyword rules version 3 (8 Dec 2026), lessons from three tool sites, 20 expert videos read on 8 Dec 2026, results page studies for 30 calculator keywords, and one local service study.
