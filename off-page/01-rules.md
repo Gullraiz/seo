@@ -6,6 +6,7 @@
 - Read the place's own rules the same day before submitting. Third party lists go stale. Record the date checked. [Our call]
 - Many launch places use nofollow links, and AlternativeTo rejects simple single purpose online tools. Expect visitors and discovery first, followed links second. Do not count nofollow links as ranking credit. [Checked 13 Dec 2026]
 - Use brand or tool name as anchor, not exact keywords. [Consensus]
+- Use a separate account (its own email) for every sign-up made for link building, never the owner's personal one. [Our call]
 - Pace: a few new places per week per site, spread over days. [Our call]
 - Automate checking, tracking and drafting only. A person approves each submission. [Our call]
 - Measure with the free Search Console Links report. Judge a link only with before and after data. [Our call, test T15]
