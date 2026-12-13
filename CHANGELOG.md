@@ -20,3 +20,6 @@ Added rules for moving a live site between hosting accounts (HM1, HM2) after a s
 Reorganized so each topic has its own file. Big files became folders with an index: `rules/03` (one file per stage), `rules/19`, `learn/01` to `learn/04`, `knowledge/evidence/`, `knowledge/findings/`, `knowledge/tests/` and `agents/`. Hosting-move rules moved to `rules/21`, index checks to `rules/22`. Added `knowledge/WHERE-THINGS-GO.md` and updated `knowledge/HOW-TO-UPDATE.md` so new material goes into the right topic file. No rule text or evidence status was changed.
 
 Also 2026-12-13: hosting-move rows HM1 set to BELIEVED (one own incident) and HM2 to PROVEN (official docs); duplicate test ID T7 renumbered to T14.
+
+## 2026-12-13, version 1.3
+Added `off-page/` (52 link rules with evidence status, rival backlink analysis for three lanes, an 8 step guide), `rules/23-off-page-links.md`, evidence file 09, tests T15 to T18 and a link log template.

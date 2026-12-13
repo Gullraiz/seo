@@ -37,6 +37,7 @@ Entry files for each builder are included, so it loads the rules by itself: `AGE
 | 10 | `rules/16` to `rules/18` | Never list, claims to doubt, page checklist |
 | 11 | `rules/19`, `rules/20` | Extra rules for tool and calculator sites (`rules/19-tool-and-calculator-sites/`), and for optimizing an existing site |
 | 11b | `rules/21`, `rules/22` | Moving a live site to another host, and index checks with early Search Console data |
+| 11c | `rules/23`, `off-page/` | Off-page SEO and links: rules with evidence status, rival backlink analysis, and an 8 step guide (`off-page/README.md`) |
 | 12 | `tools/` | How to use DataForSEO, Ahrefs, Semrush, Apify and the free sources cheaply |
 | 13 | `templates/` | Empty layouts for every output file |
 | 14 | `knowledge/` | The living part: `evidence/` (status of every rule), `findings/` (one file per finding), `tests/` (planned checks), how to add findings and retire wrong rules |
