@@ -34,6 +34,7 @@ Hard rules in short: [`agents/04-hard-rules.md`](agents/04-hard-rules.md). All s
 | Moving a live site to another host | `rules/21-moving-site-between-hosts.md` |
 | Index checks and early Search Console data | `rules/22-index-checks-and-early-data.md` |
 | Output file layouts | `templates/` |
+| Off-page SEO, link building, listings, outreach | `off-page/README.md`, then `off-page/guide/README.md` |
 | Tool or calculator sites | `rules/19-tool-and-calculator-sites/README.md` |
 
 ## Keep this repo alive

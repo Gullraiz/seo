@@ -17,3 +17,5 @@ Short version:
 Work in the owner's project folder. Use `templates/` for output file layouts. Do not write project data into this repo.
 
 This repo is living. New findings and wrong rules are handled with `knowledge/HOW-TO-UPDATE.md`.
+
+For links, listings, outreach or any off-page work, read off-page/README.md first and follow off-page/guide/README.md step by step.
