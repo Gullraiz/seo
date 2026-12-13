@@ -2,6 +2,17 @@
 
 Newest first. One entry per finding or change. Use the template at the bottom.
 
+## 2026-12-13. Moving a site between hosting accounts: downtime incident
+
+- Source: one move of a tool site between two Cloudflare accounts, 13 Dec 2026, Cloudflare docs and API.
+- Finding: the registration could not move yet (domain 7 days old, rule is more than 10 days). Building the new zone, DNS, redirects, TLS and Worker in the new account and testing it on a test address caused no harm (107 pages checked, 404 correct). Attaching the real hostnames to the new account's Worker while the new zone was still pending re-pointed the hostname and the live site showed an error for about 2 to 3 minutes. Re-attaching in the old account fixed it at once. The apex and www redirect answered normally afterward.
+- Rules affected: HM1, HM2 (new). Rule text added to `rules/12-launch-order.md`.
+- Change: added the section "Moving a live site to another hosting account".
+- Confidence: one case, but the cause is clear and repeatable. Impact on ranking: not measured, a few minutes of errors is unlikely to matter, but check Search Console crawl stats.
+- Next check: crawl stats and coverage for the site in the week after the move.
+
+---
+
 ## 2026-12-12. AdSense readiness audit of three tool sites (before applying)
 
 - Source: Google's own help pages read on 12 Dec 2026 (AdSense eligibility, Google Publisher Policies, consent rules for the EEA, UK and Switzerland, privacy policy wording), plus a build-level audit of every page of three static tool sites (about 250 pages).

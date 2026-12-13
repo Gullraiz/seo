@@ -12,3 +12,6 @@ One-line instruction: AGENTS.md now opens with the full "If you were told to fol
 ## 2026-12-12, version 1.3
 Added a mistakes log (reporting and analysis) to `learn/04`, new evidence rows SC1 to SC6, a section on index checks in `rules/20`, and test T7. Cause: a wrong guess about index status, caught by the owner.
 
+
+## 2026-12-13, version 1.4
+Added rules for moving a live site between hosting accounts (HM1, HM2) after a short outage during a test.

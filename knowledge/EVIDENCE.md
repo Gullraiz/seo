@@ -102,4 +102,5 @@ Status key: P = PROVEN, B = BELIEVED, T = TESTING, D = DISPROVEN.
 | SC4 | New pages with the exact question as the title ("what X am I in") reach positions 4 to 14 within days | 19 | B | Observation on one site, about 6 pages, 4 days. Positions may move | Re-check at week 8 |
 | SC5 | Very competitive head terms sit at positions 40 to 80 on a new domain for weeks | 19 | B | Observation on three sites, 4 days | Re-check at week 12 |
 | SC6 | First clicks on a new site come from long-tail, same-page keywords | 19 | B | Observation: most first clicks came from long, specific queries, 3 sites, 4 days | Re-check at week 8 |
-
+| HM1 | Do not attach live hostnames to a new account before the final switch; keep the old zone until the new one is confirmed | 12 | A | Own incident 13 Dec 2026: attaching custom domains in a second account (pending zone) took the live site down for a few minutes until re-attached in the old account | Re-check next account move |
+| HM2 | Cloudflare Registrar domains can move between accounts only after 10 days, and the move wipes old settings | 12 | A | Official Cloudflare docs, read 13 Dec 2026, and API field showing "domain_recently_registered" | Re-read docs before the next move |
