@@ -4,13 +4,13 @@ You do not need to know SEO before you start. This repo teaches it in the order 
 
 ## The path (about 40 minutes of reading)
 
-1. `learn/01-seo-in-plain-words.md`: the ideas and words, explained simply.
-2. `learn/02-winning-strategies.md`: the strategies that worked for us, and why.
-3. `learn/03-worked-examples.md`: real results pages and real numbers, read like an expert would.
-4. `learn/04-mistakes-to-avoid.md`: what went wrong before, so you skip it.
+1. `learn/01-seo-in-plain-words/`: the ideas and words, explained simply (start at its `README.md`).
+2. `learn/02-winning-strategies/`: the strategies that worked for us, and why.
+3. `learn/03-worked-examples/`: real results pages and real numbers, read like an expert would.
+4. `learn/04-mistakes-to-avoid/`: what went wrong before, so you skip it.
 5. `learn/05-decision-recipes.md`: simple yes or no steps for the hard calls.
 6. `rules/` in number order: the full rule set. Section numbers match file numbers.
-7. `knowledge/EVIDENCE.md`: how sure we are about each rule. Do not skip this. Some rules are proven, some are only believed, and the file says which.
+7. `knowledge/EVIDENCE.md` and the files in `knowledge/evidence/`: how sure we are about each rule. Do not skip this. Some rules are proven, some are only believed, and the file says which.
 8. `tools/` for the data tools you have, and `templates/` for the files you must write.
 
 ## The five things that matter most

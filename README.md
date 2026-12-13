@@ -24,21 +24,22 @@ Entry files for each builder are included, so it loads the rules by itself: `AGE
 
 | # | File | What it holds |
 |---|---|---|
-| 1 | `AGENTS.md` | The builder's first instructions |
+| 1 | `AGENTS.md`, `agents/` | The builder's first instructions, one file per step |
 | 1b | `learn/` | SEO from zero: plain words, winning strategies, worked examples, mistakes, decision recipes. A weak builder reads all five files first |
 | 2 | `rules/01-core-rules.md` | The ten core rules |
 | 3 | `rules/02-search-now.md` | How search and AI answers work now |
-| 4 | `rules/03-keyword-workflow.md` | Keyword research, stages 0 to 7 |
+| 4 | `rules/03-keyword-workflow/` | Keyword research, stages 0 to 7 (one file per stage) |
 | 5 | `rules/04` to `rules/06` | Local or organic intent, near-copy pages, people-first quality |
 | 6 | `rules/07` to `rules/11` | On-page rules, speed, languages, sitemaps and robots, build quality |
 | 7 | `rules/12` and `rules/13` | Launch order and after-launch checks |
 | 8 | `rules/14` | Cost discipline for paid data tools |
 | 9 | `rules/15` | The whole job as one table with output files |
 | 10 | `rules/16` to `rules/18` | Never list, claims to doubt, page checklist |
-| 11 | `rules/19`, `rules/20` | Extra rules for tool and calculator sites, and for optimizing an existing site |
+| 11 | `rules/19`, `rules/20` | Extra rules for tool and calculator sites (`rules/19-tool-and-calculator-sites/`), and for optimizing an existing site |
+| 11b | `rules/21`, `rules/22` | Moving a live site to another host, and index checks with early Search Console data |
 | 12 | `tools/` | How to use DataForSEO, Ahrefs, Semrush, Apify and the free sources cheaply |
 | 13 | `templates/` | Empty layouts for every output file |
-| 14 | `knowledge/` | The living part: evidence status of every rule, findings log, planned tests, how to add findings and retire wrong rules |
+| 14 | `knowledge/` | The living part: `evidence/` (status of every rule), `findings/` (one file per finding), `tests/` (planned checks), how to add findings and retire wrong rules |
 
 ## What the builder produces
 

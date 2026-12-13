@@ -4,9 +4,11 @@ This folder keeps the repo honest. SEO changes and some of our beliefs will turn
 
 | File | Purpose |
 |---|---|
-| `EVIDENCE.md` | Every rule, with how sure we are (status), the evidence and the next check |
-| `FINDINGS-LOG.md` | Dated list of new findings and what changed because of them |
-| `TESTS-TO-RUN.md` | Planned checks against real data, such as the Search Console review of our own sites |
+| `EVIDENCE.md` | Index of `evidence/`: one file per topic, every rule with its status, evidence and next check |
+| `FINDINGS-LOG.md` | Index of `findings/`: one file per dated finding |
+| `TESTS-TO-RUN.md` | Index of `tests/`, plus the schedule: planned checks against real data |
+| `REVIEW-SEARCH-CONSOLE.md` | The steps of the regular Search Console review |
+| `WHERE-THINGS-GO.md` | Which file each kind of new thing goes in |
 | `HOW-TO-UPDATE.md` | The exact process for adding a finding, changing a status or removing a rule |
 | `RETIRED.md` | Rules proven wrong or no longer true, with the reason. Never delete without writing here |
 

@@ -15,3 +15,6 @@ Added a mistakes log (reporting and analysis) to `learn/04`, new evidence rows S
 
 ## 2026-12-13, version 1.4
 Added rules for moving a live site between hosting accounts (HM1, HM2) after a short outage during a test.
+
+## 2026-12-13, version 1.5
+Reorganized so each topic has its own file. Big files became folders with an index: `rules/03` (one file per stage), `rules/19`, `learn/01` to `learn/04`, `knowledge/evidence/`, `knowledge/findings/`, `knowledge/tests/` and `agents/`. Hosting-move rules moved to `rules/21`, index checks to `rules/22`. Added `knowledge/WHERE-THINGS-GO.md` and updated `knowledge/HOW-TO-UPDATE.md` so new material goes into the right topic file. No rule text or evidence status was changed.

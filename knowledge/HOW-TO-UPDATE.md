@@ -2,13 +2,17 @@
 
 Do this whenever the owner shares new SEO research, new data (for example a Search Console export), a new official statement, or when your own work shows a rule fails. Keep it short. Do it in the same session you learn the thing.
 
+## Where does it go?
+
+Never add text to a big catch-all file. Use the routing table in `WHERE-THINGS-GO.md` and put each thing in the file for its topic.
+
 ## Step 1. Capture the finding
 
-Write an entry at the top of `knowledge/FINDINGS-LOG.md` with the template. Include: source, numbers, dates, how many cases. If the source is private data (a Search Console export), store only the summary numbers, never raw exports or account details.
+Create a new file in `knowledge/findings/` with the template (`findings/_TEMPLATE.md`), and add a row at the top of `knowledge/FINDINGS-LOG.md`. Include: source, numbers, dates, how many cases. If the source is private data (a Search Console export), store only the summary numbers, never raw exports or account details.
 
 ## Step 2. Find the rules it touches
 
-Search `knowledge/EVIDENCE.md` for the related IDs. Also search `rules/` and `learn/` for the text that states it. If no rule covers it, add one (Step 6).
+Search `knowledge/evidence/` for the related IDs. Also search `rules/` and `learn/` for the text that states it. If no rule covers it, add one (Step 4, new rule).
 
 ## Step 3. Decide the new status
 
@@ -25,16 +29,16 @@ Remember that searches change. A PROVEN rule can fall back to BELIEVED if condit
 
 ## Step 4. Update the rule text
 
-- Strengthened rule: add the evidence and date to the row in `EVIDENCE.md`. Change the confidence mark in the `rules/` file if it has one.
+- Strengthened rule: add the evidence and date to the row in the matching file in `knowledge/evidence/`. Change the confidence mark in the `rules/` file if it has one.
 - Changed rule: edit the sentence in `rules/` and every place that repeats it (`learn/`, `AGENTS.md`, `templates/`). Search for the old wording to find them all.
-- Disproven rule: remove it from `rules/` and `learn/`. Copy it to `knowledge/RETIRED.md` with the reason, the evidence and the date. Change its row in `EVIDENCE.md` to DISPROVEN and point to RETIRED.
-- New rule: add it to the right file in `rules/`, add a row with a new ID in `EVIDENCE.md` (status BELIEVED or TESTING unless Step 3 allows PROVEN).
+- Disproven rule: remove it from `rules/` and `learn/`. Copy it to `knowledge/RETIRED.md` with the reason, the evidence and the date. Change its row in `knowledge/evidence/` to DISPROVEN and point to RETIRED.
+- New rule: add it to the right file in `rules/`, add a row with a new ID in the matching file in `knowledge/evidence/` (status BELIEVED or TESTING unless Step 3 allows PROVEN).
 
-Rules and evidence must never disagree. After every edit, check that the statuses in `EVIDENCE.md` match the marks in `rules/`.
+Rules and evidence must never disagree. After every edit, check that the statuses in `knowledge/evidence/` match the marks in `rules/`.
 
 ## Step 5. Log it and tell the owner
 
-- Add the "Change" line to the log entry.
+- Add the "Change" line to the finding file.
 - Add a line to `CHANGELOG.md` with the date and what changed.
 - Tell the owner in two or three sentences: what we learned, which rule changed, what to do differently now.
 - Commit with a clear message, for example "Findings 2026-03-10: Search Console review of site A and B".
@@ -45,20 +49,14 @@ Rules and evidence must never disagree. After every edit, check that the statuse
 - Write "a calculator site" or "a tool site", with the numbers.
 - If the finding is only true for one niche, say so in the rule ("for tool sites", "for local sites").
 
-## The regular review: Search Console analysis of our own sites
+## The regular review
 
-When the owner says "review Search Console" (planned for 2 to 3 months after launch, then every quarter), run it like this.
-
-1. Ask for exports for each site: Performance by query and by page (last 28 days and last 3 months), Pages indexed report, and the AI feature report if present. Also Bing Webmaster Tools data.
-2. Work through `knowledge/TESTS-TO-RUN.md` one test at a time. Put each answer in the findings log.
-3. For each page at positions 2 to 20, list the real queries to add. For each page with a click gap, write a new title and description.
-4. Compare predictions with results: chance of page one against reality, planning volume against impressions, expected visits against clicks.
-5. Update the statuses in `EVIDENCE.md`. Move wrong rules to `RETIRED.md`.
-6. Update the numbers that depend on results (hit rate goals, budget, tier assumptions).
-7. Write one summary for the owner: what was right, what was wrong, what to change in the next site.
+When the owner says "review Search Console", follow `knowledge/REVIEW-SEARCH-CONSOLE.md`.
 
 ## Keeping the repo tidy
 
-- One topic per file. Keep each file under about 4 KB where possible. Split rather than grow.
+- One topic per file. Keep each file under about 4 KB. Split rather than grow: turn the file into a folder with a `README.md` index and one file per topic, and keep the old number prefix so links still work.
+- Every folder has an index (`README.md`, or the entry file named in `README.md`) that links each file. Update it when you add, split or rename a file.
+- Do not repeat the same rule in two places. State it once and link to it.
 - Plain words. No long dashes. Every file starts with a clear heading.
 - Review the whole repo every 6 months, or after any big Google update.
