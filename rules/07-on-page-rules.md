@@ -17,7 +17,7 @@
 15. **Open Graph and share image** per page, for sharing.
 16. **Images:** real alt text, width and height set, modern formats, no giant files.
 17. **Missing pages return a real 404 status,** never a 200 page that says "not found".
-18. **www and non-www, http and https:** one version only, others 301 redirect to it.
+18. **www and non-www, http and https:** one version only, others 301 redirect to it. Check each variant with `curl -I` before launch: a 200 on any other variant is a bug. Cloudflare Workers and Pages do not add these redirects by default.
 19. **Plain words.** Short sentences. One idea per sentence. Name the thing instead of "it" or "this". Numbers in tables.
 
 ---

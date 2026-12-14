@@ -10,6 +10,7 @@
 | Editing live pages all the time | Leave the site alone. Look again at weeks 4, 8 and 12 |
 | Unrealistic goals (80 percent hit rate) | 60 percent is good, 45 the least |
 | Keeping a long chat going | New chat per site or big job. Keep the repo and files as memory |
+| Treating www or http rows in Search Console as normal without checking the redirect exists | `curl -I` every host variant; a 200 means a live duplicate host (SC9) |
 | Usage limits stopping helpers mid-task | Commit in small steps and keep a status file |
 
 ---

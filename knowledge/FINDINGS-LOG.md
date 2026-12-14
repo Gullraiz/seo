@@ -4,6 +4,8 @@ Newest first. One finding per file in `findings/`, named `YYYY-MM-DD-short-slug.
 
 | Date | Finding |
 |---|---|
+| 2026-12-14 | [www and http versions not redirected, Google chose www as canonical](findings/2026-12-14-host-variants-not-redirected.md) |
+| 2026-12-14 | [Cloudflare email obfuscation shows as a 404](findings/2026-12-14-cloudflare-email-protection-404.md) |
 | 2026-12-14 | [Text inside inline scripts was read as links (junk 404 and canonical URLs)](findings/2026-12-14-script-text-read-as-links.md) |
 | 2026-12-13 | [Off-page link research and rival backlink profiles](findings/2026-12-13-off-page-link-research.md) |
 | 2026-12-13 | [Favicon: blue default icon on the home result](findings/2026-12-13-favicon-blue-default-icon.md) |

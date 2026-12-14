@@ -23,3 +23,6 @@ Also 2026-12-13: hosting-move rows HM1 set to BELIEVED (one own incident) and HM
 
 ## 2026-12-13, version 1.3
 Added `off-page/` (52 link rules with evidence status, rival backlink analysis for three lanes, an 8 step guide), `rules/23-off-page-links.md`, evidence file 09, tests T15 to T18 and a link log template.
+
+## 2026-12-14, version 1.6
+From two Cloudflare service sites: SC8 changed (a www or http row is normal only after each variant returns a 301), new SC9 (a duplicate host returning 200 can win as Google-selected canonical; fix with 301s) and SC10 (Cloudflare email obfuscation 404 is harmless). SC2 got more evidence. Host check added to `rules/07` item 18, mistake row added to `learn/04`.
