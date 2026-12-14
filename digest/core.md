@@ -37,7 +37,7 @@
 9. Scraping tools (Apify) only when main SEO data tool cannot do job. Second bill. Check price first.
 10. Never retry call that answered "may have already executed". Check saved file and log first.
 11. Budget: ~$5–$10 for keyword pass of whole new site; ~$0.20 per page for that page's own study. Stop and report before going past either.
-12. Research rounds once, save. Refresh only every 6 months.
+12. Do research rounds once, save. Refresh only every 6 months.
 13. No tools available: use free sources (PAA, autocomplete, Trends, Reddit, Search Console, Bing, browser reading live results). Method same, slower.
 14. Cross-check one tool with another where possible (e.g., Google Ads volume vs clickstream volume). Plan with lower number.
 
@@ -52,12 +52,12 @@
   - `evidence/04-page-tool-design.md`: D1–D7, page and tool design
   - `evidence/05-local-service-language.md`: L1–L5, local/service/second-language sites
   - `evidence/06-process-cost.md`: C1–C6, process/cost/launch habits
-  - `evidence/07-search-console-index.md`: SC1–SC8, Search Console and index checks
+  - `evidence/07-search-console-index.md`: SC1–SC10, Search Console and index checks
   - `evidence/08-hosting-moves.md`: HM1, HM2, moving site between hosting accounts
   - `evidence/09-off-page-links.md`: OP1–OP52, off-page and links
 - Adding rule: add row to topic file, next free ID in prefix. If no file fits, start new `evidence/NN-topic.md`, new ID prefix, add line to table. Keep each file under ~4 KB. See `HOW-TO-UPDATE.md`.
 
 ### knowledge/RETIRED.md
 - Never delete a rule without writing it here first.
-- Table: Date | Rule | Why retired | Evidence | Replaced by. Currently (none yet).
-- Entry format: date, old rule in original words, evidence that killed it (numbers or link), what to do instead. Also note weak outside rules tested, so no builder tries again.
+- Entry format: Date, old rule in original words, evidence that killed it (numbers or link), what to do instead. Also note weak outside-source rules tested, so no builder tries again.
+- Table: (none yet).
