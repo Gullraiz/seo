@@ -15,6 +15,7 @@
 | Committing a node_modules link | Ignore `node_modules` with no trailing slash |
 | Tests that depend on the time of day | Fix the clock in the test |
 | Running too many test runners on a small machine | Three at most. Rerun timing tests before calling a bug |
+| Wrote slash-words or links with an empty query as one string in a tool script (`'/12'`, `'/div'`, `'/page?r='`). Google listed them as junk 404 and canonical URLs | Split the string (`'/page' + '?r='`) or reword the label. Run a script that scans inline scripts for these before launch (our `scripts/qa/script_urls.py`). Read the example URLs of every Search Console reason before changing anything |
 
 ---
 Part of: [Learn index](../00-read-me-first.md)

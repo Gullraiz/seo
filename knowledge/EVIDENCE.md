@@ -16,7 +16,7 @@ Status key: P = PROVEN, B = BELIEVED, T = TESTING, D = DISPROVEN.
 | [`evidence/04-page-tool-design.md`](evidence/04-page-tool-design.md) | D1 to D7 | Page and tool design |
 | [`evidence/05-local-service-language.md`](evidence/05-local-service-language.md) | L1 to L5 | Local, service and second-language sites |
 | [`evidence/06-process-cost.md`](evidence/06-process-cost.md) | C1 to C6 | Process, cost and launch habits |
-| [`evidence/07-search-console-index.md`](evidence/07-search-console-index.md) | SC1 to SC6 | Search Console and index checks |
+| [`evidence/07-search-console-index.md`](evidence/07-search-console-index.md) | SC1 to SC8 | Search Console and index checks |
 | [`evidence/08-hosting-moves.md`](evidence/08-hosting-moves.md) | HM1, HM2 | Moving a site between hosting accounts |
 | [`evidence/09-off-page-links.md`](evidence/09-off-page-links.md) | OP1 to OP52 | Off-page and links |
 
