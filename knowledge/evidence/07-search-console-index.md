@@ -10,6 +10,8 @@
 | SC4 | New pages with the exact question as the title ("what X am I in") reach positions 4 to 14 within days | 19 | B | Observation on one site, about 6 pages, 4 days. Positions may move | Re-check at week 8 |
 | SC5 | Very competitive head terms sit at positions 40 to 80 on a new domain for weeks | 19 | B | Observation on three sites, 4 days | Re-check at week 12 |
 | SC6 | First clicks on a new site come from long-tail, same-page keywords | 19 | B | Observation: most first clicks came from long, specific queries, 3 sites, 4 days | Re-check at week 8 |
+| SC7 | Google reads path-like text inside inline scripts (`'/12'`, `'/div'`, `'/page?x='`) as crawl candidates and lists them as 404 or "alternate page" URLs | 19, 22 | B | One incident, 3 sites, every example URL matched a string in the code. Google has not said this | After the fix, see whether those URLs stop appearing in new emails |
+| SC8 | In week 1 to 3 these reasons are normal and need no fix: www redirect, canonical alternates, "Crawled or Discovered, currently not indexed" | 22 | B | 3 sites, one week. Do not press Validate Fix for them | Re-check at week 4 |
 
 ---
 Part of: [Evidence index](../EVIDENCE.md)
