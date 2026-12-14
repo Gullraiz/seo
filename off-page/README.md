@@ -21,6 +21,7 @@ Built 2026-12-13 from Google's own pages, practitioner write-ups, and backlink d
 |---|---|
 | [rules/](rules/README.md) | The rules, one topic per file, with status and sources |
 | [competitors/](competitors/README.md) | Backlink profiles of rival tool sites, by lane, and the gaps |
+| [link-sources/](link-sources/README.md) | Free link sources list (hidden first, then easier), expert tactics study, rival link patterns, authority numbers (14 Dec 2026) |
 | [guide/](guide/README.md) | The step by step to-do guide for a builder (8 steps) |
 | [sources.md](sources.md), [sources-2.md](sources-2.md) | Every source with date read |
 | [research-limits.md](research-limits.md) | What we could not check, and the next checks |
