@@ -13,3 +13,4 @@ Evidence rows: SC1 to SC3, SC7 to SC10 in `knowledge/evidence/07-search-console-
 
 ---
 Part of the SEO rules in this repo. Confidence marks: [Proven], [Consensus], [Our call].
+- Many impressions but zero clicks in week 1 to 2: first break impressions down by day and by query. A head term at position 4 that fades within days is a new-site test slot or a list that no longer shows the page. Search the query by hand and see if the page is really in the normal list before touching titles. Do not edit titles on under 30 impressions. Re-check at day 12 and 15. [SC10, believed, 1 site]
