@@ -26,3 +26,6 @@ Added `off-page/` (52 link rules with evidence status, rival backlink analysis f
 
 ## 2026-12-14, version 1.6
 From two Cloudflare service sites: SC8 changed (a www or http row is normal only after each variant returns a 301), new SC9 (a duplicate host returning 200 can win as Google-selected canonical; fix with 301s) and SC10 (Cloudflare email obfuscation 404 is harmless). SC2 got more evidence. Host check added to `rules/07` item 18, mistake row added to `learn/04`.
+
+## 2026-12-23, version 1.7
+New finding (observation only): two new tool sites lost nearly all impressions about 2 weeks after launch, inside Google's December core update, with no technical fault found. Process lessons added (final vs incomplete days, read the status dashboard directly, check index state with URL Inspection).
