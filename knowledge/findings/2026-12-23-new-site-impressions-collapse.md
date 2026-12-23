@@ -8,6 +8,9 @@
   - Before the drop, site A had 7.4K impressions across 75 pages at average position 34, so most were deep, unstable results.
   - No difference between indexed and not indexed pages in text length (median about 1,100 words each), link count or crawl date.
   - Google's December core update ran 2 to 18 Dec. Both drops fall inside it. The January core update was only preannounced on 16 Dec.
+  - Pages Google crawled after 14 Dec: 7 of 7 are not indexed. Pages in the index: 0 of 25 crawled after 10 Dec. The 25 may simply not be re-checked yet.
+  - Near-copy check on all 79 pages: no pair overlaps more than 14%, typical 6 to 9%. Not-indexed pages are slightly more unique. The thin or copied page guess is not supported.
+  - Most Googlebot 404 and 403 hits were fake bots probing secret files, not Google.
 - Rules affected: SC6 (first impressions on a new site). No status changed.
 - Change: new mistakes recorded in `learn/04`. No rule changed.
 - Confidence: 2 sites, 1 event. The core update as cause is a guess, because the third site did not move.
