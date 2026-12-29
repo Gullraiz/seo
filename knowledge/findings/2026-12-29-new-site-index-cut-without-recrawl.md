@@ -7,6 +7,8 @@
 - Same period: MaterialHangar 77 of 80 indexed but 0 clicks and about 0 impressions since 16 Dec (ranking loss, not index loss). TestHangar 108 indexed, 88 clicks and 12.3K impressions in 28 days, no drop.
 - Rules affected: none changed. A near-copy check of all 79 pages (23 Dec) found no duplicates, so thin or copied content is not supported as the cause.
 - Change: none. Cause is UNPROVEN. Timing fits Google's December 2026 core update (2 to 18 Dec) and a new-site quality judgement; TestHangar (older, more pages indexed) did not move.
+- Outside sources (web lookup 29 Dec; community posts are opinion, not Google): other owners report the same "Crawled - currently not indexed" drop after the December 2026 core update (Google Search Central thread 19 Dec, r/TechSEO, WebmastersUn, BlackHatWorld). Community replies say recovery takes weeks to months and often shows only at the next core update. John Mueller, about 10 Nov 2026: "Just making the site smaller doesn't significantly raise the overall quality" (seroundtable.com/google-crawled-discovered-currently-not-indexed-42507.html). Google core update guidance calls deleting content "a last resort" (developers.google.com/search/docs/appearance/core-updates). No dated recovery report found.
+- Test chosen (draft, not approved): improve ONE tool family and leave the rest untouched as control, rather than slimming the site. Slim-down kept as a later option.
 - Confidence: low. One site, one event, no control.
 - Next check: 6 Jan 2027 complete days. If the index count stays near 7 and impressions stay 0, treat it as a site-wide quality decision. Compare TestHangar page types that stayed indexed.
 
