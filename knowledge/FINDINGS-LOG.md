@@ -4,6 +4,7 @@ Newest first. One finding per file in `findings/`, named `YYYY-MM-DD-short-slug.
 
 | Date | Finding |
 |---|---|
+| 2026-12-29 | [New tools site lost 70% of indexed pages, most without a re-crawl](findings/2026-12-29-new-site-index-cut-without-recrawl.md) |
 | 2026-12-14 | [www and http versions not redirected, Google chose www as canonical](findings/2026-12-14-host-variants-not-redirected.md) |
 | 2026-12-14 | [Cloudflare email obfuscation shows as a 404](findings/2026-12-14-cloudflare-email-protection-404.md) |
 | 2026-12-14 | [Text inside inline scripts was read as links (junk 404 and canonical URLs)](findings/2026-12-14-script-text-read-as-links.md) |
