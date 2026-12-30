@@ -8,14 +8,14 @@
   - Before the drop, site A had 7.4K impressions across 75 pages at average position 34, so most were deep, unstable results.
   - No difference between indexed and not indexed pages in text length (median about 1,100 words each), link count or crawl date.
   - Google's December core update ran 2 to 18 Dec. Both drops fall inside it. The January core update was only preannounced on 16 Dec.
-  - Pages Google crawled after 14 Dec: 7 of 7 are not indexed. Pages in the index: 0 of 25 crawled after 10 Dec. The 25 may simply not be re-checked yet.
+  - 23 Dec observation: the 7 pages crawled after 14 Dec were all not indexed, and none of the 25 indexed pages had been crawled after 10 Dec. This led to a guess (pages drop when re-crawled). The guess was WRONG, see the 30 Dec line.
   - Near-copy check on all 79 pages: no pair overlaps more than 14%, typical 6 to 9%. Not-indexed pages are slightly more unique. The thin or copied page guess is not supported.
   - Most Googlebot 404 and 403 hits were fake bots probing secret files, not Google.
-  - 30 Dec re-check: site A indexed fell from 25 to 7 and "crawled, not indexed" rose from 57 to 74, as predicted. Both sites still near zero (0 to 4 a day). Site B index stable (77 of 80). The older third site kept growing (384 to 895 a day, 108 indexed).
+  - 29 to 30 Dec: indexed fell from 25 (23 Dec) to 7 (same on 29 and 30 Dec). "Crawled, not indexed" went from 57 to 74. About 18 pages dropped with no new crawl (for example two pages kept their last-crawl date of 8 Dec). So the "drop when re-crawled" guess is disproven for this case. Google cut the index on its own schedule. It did not keep shrinking between 29 and 30 Dec. Both sites still near zero (0 to 4 a day). Site B index stable (77 of 80). The older third site kept growing.
 - Rules affected: SC6 (first impressions on a new site). No status changed.
 - Change: new mistakes recorded in `learn/04`. No rule changed.
 - Confidence: 2 sites, 1 event. The core update as cause is a guess, because the third site did not move.
-- Next check: after the next review, compare indexed counts and impressions on both sites. Look at whether the two sites that fell share a trait the third lacks (a thin template, near-similar page sets, a very large number of pages at once).
+- Next check (6 Jan): after the next review, compare indexed counts and impressions on both sites. Look at whether the two sites that fell share a trait the third lacks (a thin template, near-similar page sets, a very large number of pages at once).
 
 ## Lessons (process, proven by our own mistakes)
 1. Search Console days that stay unchanged for 2 days are final. "Incomplete last day" does not explain a drop that is still there two days later.
