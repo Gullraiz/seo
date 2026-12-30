@@ -11,6 +11,7 @@
   - Pages Google crawled after 14 Dec: 7 of 7 are not indexed. Pages in the index: 0 of 25 crawled after 10 Dec. The 25 may simply not be re-checked yet.
   - Near-copy check on all 79 pages: no pair overlaps more than 14%, typical 6 to 9%. Not-indexed pages are slightly more unique. The thin or copied page guess is not supported.
   - Most Googlebot 404 and 403 hits were fake bots probing secret files, not Google.
+  - 30 Dec re-check: site A indexed fell from 25 to 7 and "crawled, not indexed" rose from 57 to 74, as predicted. Both sites still near zero (0 to 4 a day). Site B index stable (77 of 80). The older third site kept growing (384 to 895 a day, 108 indexed).
 - Rules affected: SC6 (first impressions on a new site). No status changed.
 - Change: new mistakes recorded in `learn/04`. No rule changed.
 - Confidence: 2 sites, 1 event. The core update as cause is a guess, because the third site did not move.
